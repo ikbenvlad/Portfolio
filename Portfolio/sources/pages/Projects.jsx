@@ -19,11 +19,11 @@ function Projects() {
       desc: 'A Processing project in which you catch balls falling from the sky.',
       link: 'https://github.com/ikbenvlad/Eindopdracht-ROC-inleiding-programmeren'
     },
-    {
-      title: 'Diorama Horizon',
-      desc: 'A minimap and world map engine written in Rust, with waypoints, a radar and cave views.',
-      link: 'https://github.com/ikbenvlad/diorama-horizon'
-    },
+    // {
+    //   title: 'Diorama Horizon',
+    //   desc: 'A minimap and world map engine written in Rust, with waypoints, a radar and cave views.',
+    //   link: 'https://github.com/ikbenvlad/diorama-horizon'
+    // },
     {
       title: 'QuantumVault',
       desc: 'A team-made 3D puzzle game made in Unity. I worked on the player model, animations and narrator logic as well as documentation.',
