@@ -1,4 +1,4 @@
-import{r as a,g as i,j as n}from"./index-CBghY4Yl.js";import{B as l,p as h,c as r}from"./posts-B6wTfuTt.js";const d=`---
+import{r as a,g as i,j as n}from"./index-cFs91_JG.js";import{B as l,p as h,c as r}from"./posts-BBiURUXP.js";const d=`---
 title: "Finally finished this bullshit"
 date: 2026-12-02
 pinned: false
