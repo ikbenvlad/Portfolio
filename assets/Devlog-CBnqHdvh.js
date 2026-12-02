@@ -1,4 +1,4 @@
-import{r as a,g as i,j as n}from"./index-cFs91_JG.js";import{B as l,p as h,c as r}from"./posts-BBiURUXP.js";const d=`---
+import{r as a,g as i,j as o}from"./index-DV9WS3dX.js";import{B as l,p as r,c as h}from"./posts-DpeU5YUM.js";const d=`---
 title: "Finally finished this bullshit"
 date: 2026-12-02
 pinned: false
@@ -19,5 +19,7 @@ And hopefully I'll get a sufficient grade, I guess we'll see in the next log ðŸ˜
 
 To check out the GitHub page, check out [this link](https://github.com/TREYX77/QuantumVault) or my [projects page](https://ikbenvlad.github.io/Portfolio/projects).
 
-To check out the (genuinely shitty) game, I left the development build zip [here](https://mega.nz/fm/TJkQkATI). Enjoy it if you can LMFAO.
-`,s=Object.entries(Object.assign({"../posts/2026-12-02-finally-finished-this-bullshit.md":d})).map(([e,t])=>{const o=h(t);return o&&{...o,slug:e.slice(e.lastIndexOf("/")+1,-3)}}).filter(Boolean).sort(r);function g(){return a.useEffect(()=>{document.querySelectorAll(".blog-post").forEach((t,o)=>{i.from(t,{scrollTrigger:{trigger:t,start:"top 90%"},opacity:0,y:50,delay:o*.2,duration:1})})},[]),n.jsxs("section",{className:"container",children:[n.jsx("h2",{className:"section-title",children:"Devlog"}),s.length===0&&n.jsx("p",{children:"No posts yet. Check back soon."}),s.map(e=>n.jsx(l,{title:e.title,date:e.date,pinned:e.pinned,body:e.body},e.slug))]})}export{g as default};
+Other than that, thanks for reading <3
+
+Stay safe, until next time.
+`,s=Object.entries(Object.assign({"../posts/2026-12-02-finally-finished-this-bullshit.md":d})).map(([e,t])=>{const n=r(t);return n&&{...n,slug:e.slice(e.lastIndexOf("/")+1,-3)}}).filter(Boolean).sort(h);function g(){return a.useEffect(()=>{document.querySelectorAll(".blog-post").forEach((t,n)=>{i.from(t,{scrollTrigger:{trigger:t,start:"top 90%"},opacity:0,y:50,delay:n*.2,duration:1})})},[]),o.jsxs("section",{className:"container",children:[o.jsx("h2",{className:"section-title",children:"Devlog"}),s.length===0&&o.jsx("p",{children:"No posts yet. Check back soon."}),s.map(e=>o.jsx(l,{title:e.title,date:e.date,pinned:e.pinned,body:e.body},e.slug))]})}export{g as default};
