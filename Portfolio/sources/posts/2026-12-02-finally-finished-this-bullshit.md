@@ -19,4 +19,6 @@ And hopefully I'll get a sufficient grade, I guess we'll see in the next log ðŸ˜
 
 To check out the GitHub page, check out [this link](https://github.com/TREYX77/QuantumVault) or my [projects page](https://ikbenvlad.github.io/Portfolio/projects).
 
-To check out the (genuinely shitty) game, I left the development build zip [here](https://mega.nz/fm/TJkQkATI). Enjoy it if you can LMFAO.
+Other than that, thanks for reading <3
+
+Stay safe, until next time.
